@@ -19,17 +19,24 @@ import ollama
 
 response = ollama.chat(
     model="llama3.2:1b",
-    messages =[
-        {
-            "role":"system",
-            "content":"you are a python teacher. Explain in simple"
-
-        },
-        {
-            "role":"user",
-            "content":"What is variable"
-        }
-    ],
+    messages=[
+    {
+        "role": "system",
+        "content": "You are a Python teacher."
+    },
+    {
+        "role": "user",
+        "content": "What is a variable?"
+    },
+    {
+        "role": "assistant",
+        "content": "A variable stores a value."
+    },
+    {
+        "role": "user",
+        "content": "Give me an example."
+    }
+],
     options ={
         "temperature":0.1,
          "top_p":0.9,
